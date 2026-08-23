@@ -1,21 +1,132 @@
-MIT License
+# Non-Commercial Source-Available License (NCSAL)
 
-Copyright (c) 2026 Fokker
+**Version 1.0**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Copyright © 2026 Kees Fokker. All rights reserved.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## 1. Definitions
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+For the purposes of this License:
+
+**“Software”** means the source code, binaries, documentation, configuration files, and other materials distributed with this project under this License.
+
+**“Author”** means Kees Fokker, the copyright holder of the Software.
+
+**“Derivative Work”** means any modification, adaptation, translation, or other work based substantially on the Software.
+
+**“Commercial Use”** means any use of the Software or a Derivative Work that is primarily intended for or directed toward commercial advantage, monetary compensation, revenue generation, or business activity.
+
+**“Non-Commercial Use”** means use for personal, educational, hobbyist, academic, research, testing, evaluation, or other purposes that are not intended to generate commercial revenue or provide a commercial advantage.
+
+**“Distribution”** means making the Software or a Derivative Work available to another person or organization, whether publicly or privately.
+
+## 2. Copyright
+
+The Software is protected by applicable copyright laws.
+
+All copyright and other intellectual property rights in the original Software remain with the Author.
+
+Nothing in this License transfers ownership of the Software or its intellectual property to any other person or organization.
+
+## 3. Grant of License
+
+Subject to the terms of this License, the Author grants you a worldwide, royalty-free, non-exclusive license to:
+
+* use the Software for Non-Commercial Use;
+* study and inspect the source code;
+* copy the Software;
+* modify the Software;
+* create Derivative Works for Non-Commercial Use;
+* distribute the original Software for Non-Commercial Use; and
+* distribute modified versions of the Software for Non-Commercial Use.
+
+You may also submit modifications, bug fixes, documentation, or other contributions to the project.
+
+## 4. Contributions
+
+By submitting a contribution to the project, you grant the Author a perpetual, worldwide, non-exclusive, royalty-free license to use, reproduce, modify, distribute, sublicense, and commercially exploit that contribution as part of the Software or any Derivative Work.
+
+You retain ownership of your contribution, except to the extent that you voluntarily transfer those rights to the Author through a separate written agreement.
+
+You represent that you have the legal right to submit the contribution under these terms.
+
+The Author may choose whether or not to include any contribution in the official project.
+
+## 5. Commercial Use
+
+Commercial Use of the Software or any Derivative Work is **not permitted** under this License.
+
+Without obtaining separate written permission from the Author, you may not:
+
+* sell the Software;
+* sell a Derivative Work;
+* use the Software as part of a commercial product or service;
+* use the Software to provide a paid service;
+* incorporate the Software into hardware or other products offered commercially;
+* distribute the Software as part of a commercial offering; or
+* use the Software primarily to obtain commercial advantage or monetary compensation.
+
+The Author retains the exclusive right to commercially use, license, sell, distribute, or otherwise exploit the Software.
+
+The Author may grant separate commercial licenses to individuals or organizations at the Author's discretion.
+
+## 6. Non-Commercial Distribution
+
+You may distribute the Software or a Derivative Work free of charge for Non-Commercial Use, provided that:
+
+1. this License is included with the distribution;
+2. the copyright notice is preserved;
+3. you clearly identify modifications that you have made; and
+4. you do not represent the modified Software as the original Software.
+
+You may not impose additional restrictions that prevent recipients from exercising the rights granted by this License.
+
+## 7. Forks and Modified Versions
+
+You may create and maintain forks of the Software for Non-Commercial Use.
+
+Forks and Derivative Works remain subject to this License unless you have obtained separate written permission from the Author.
+
+Creating a fork does not grant you any right to commercially exploit the original Software or the Author's intellectual property.
+
+## 8. Trademarks and Project Identity
+
+This License does not grant permission to use the project's name, logo, trademarks, service marks, or other branding belonging to the Author.
+
+You may state that your project is based on or derived from this Software, provided that such statements are truthful and do not imply endorsement by the Author.
+
+## 9. No Patent License
+
+This License does not grant any patent rights or licenses.
+
+Any patent rights associated with the Software remain with their respective owners.
+
+## 10. No Warranty
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+## 11. Termination
+
+Your rights under this License automatically terminate if you violate its terms.
+
+Upon termination, you must cease using and distributing the Software and any Derivative Works, except where applicable law provides otherwise.
+
+Rights granted to recipients who have received the Software in accordance with this License and who have not themselves violated this License are not affected by your violation.
+
+## 12. Future Licensing
+
+The Author may release future versions of the Software under different licenses or offer separate commercial licenses.
+
+No provision of this License prevents the Author from commercially developing, licensing, selling, or otherwise exploiting the Software.
+
+## 13. Reservation of Rights
+
+All rights not expressly granted by this License are reserved by the Author.
+
+In particular, the Author reserves the exclusive right to commercially exploit the Software and its Derivative Works.
+
+---
+
+**Copyright © 2026 Kees Fokker. All rights reserved.**
